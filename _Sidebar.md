@@ -1,3 +1,3 @@
 [Home](https://github.com/sweagleDemo/cdmPolicies/wiki/Home)
-  * [noClearSensitiveData](https://github.com/sweagleDemo/cdmPolicies/wiki/noClearSensitiveData)  
-  * [unresolvedVariables](https://github.com/sweagleDemo/cdmPolicies/wiki/unresolvedVariables)
+  * [no clear Sensitive Data](https://github.com/sweagleDemo/cdmPolicies/wiki/noClearSensitiveData)  
+  * [unresolved Variables](https://github.com/sweagleDemo/cdmPolicies/wiki/unresolved-Variables)
