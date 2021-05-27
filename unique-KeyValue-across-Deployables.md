@@ -1,7 +1,7 @@
 ## description
 This policy accepts a comma separated list of keyNames, and will check that the corresponding value is different across all mapped deployables. A failure is triggered in case the keyName is not found in the primary deployable. A warning is triggered in case the keyName is not found in one of the additional deployables. 
 
-![screenshot](https://github.com/sweagleDemo/uniqueKV_crossDeployables/blob/main/Screen%20Shot%202021-05-18.png)
+![screenshot](https://github.com/sweagleDemo/cdmPolicies/blob/main/uniqueKVcrossDeployables/img/validationResultPage.png)
 
 ## mapping input
 1. keyName: comma separated list of keyNames
